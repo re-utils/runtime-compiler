@@ -1,7 +1,7 @@
 {
   "lockfileVersion": 1,
   "root": {
-    "version": "5.0.1",
+    "version": "5.0.2",
     "specs": {
       "devDependencies": {
         "@swc/core": "^1.16.22",
