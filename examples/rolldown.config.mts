@@ -25,7 +25,7 @@ export default defineConfig({
 
           // custom options
           mangle: true,
-          compress: true,
+          compress: true
         }),
     },
   ],

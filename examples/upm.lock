@@ -3,16 +3,16 @@
   "root": {
     "specs": {
       "dependencies": {
-        "@mapl/framework": "2.1.0"
+        "@mapl/framework": "2.2.1"
       }
     },
     "dependencies": {
-      "@mapl/framework": "2.1.0"
+      "@mapl/framework": "2.2.1"
     }
   },
   "packages": {
-    "@mapl/framework@2.1.0": {
-      "integrity": "sha512-WitsSVwcTyGPrjTEuJ2S+x31XP3QBcXjnELDA5IlBmmGgwCJjx6RC6UBaUHVNwCHUR+8Z+Q9Wn8bAL2H3Odhjw==",
+    "@mapl/framework@2.2.1": {
+      "integrity": "sha512-2ilJ+iFiotMTihz+e8eZA6Hp5WuN3YN9ivw6vb6c9CDaQ2t+11B8uRkEqAfVrz4x67bObpMJPYSayT5sIererA==",
       "dependencies": {
         "@mapl/pattern-router": "0.2.0"
       }

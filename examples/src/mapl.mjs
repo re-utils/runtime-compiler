@@ -1,17 +1,16 @@
 import evaluate from 'runtime-compiler';
-
-import { hook, route } from '@mapl/framework';
-import { compile, ids } from '@mapl/framework/wintertc';
+import { hook, route, compile, text } from '@mapl/framework';
 
 const router = route.group(
   [
-    hook.error((e) => {
+    hook.error((e, c) => {
       console.error(e);
-      return new Response('error', { status: 500 });
+      c.status = 500;
+      return text(c, 'error');
     }),
   ],
-  route.get('/:id', (params) => new Response(params.id)),
-  route.get('*', (req) => new Response(req.url), ids.request),
+  route.get('/:id', (c, params) => text(c, params.id)),
+  route.get('*', (c) => text(c, c.req.url)),
 );
 
 export default {
